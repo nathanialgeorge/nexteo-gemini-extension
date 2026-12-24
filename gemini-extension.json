@@ -1,0 +1,10 @@
+{
+  "name": "nexteo",
+  "version": "1.0.0",
+  "description": "NextEO AI search visibility: scores, prompts, citations and checks for your sites (Agency plan).",
+  "mcpServers": {
+    "nexteo": {
+      "httpUrl": "https://api.nexteo.ai/mcp"
+    }
+  }
+}
