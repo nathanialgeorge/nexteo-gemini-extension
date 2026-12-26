@@ -14,13 +14,17 @@ Restart Gemini CLI after installing.
 
 ## Sign in
 
-NextEO uses OAuth. The first time Gemini CLI connects, it opens your browser so you can sign in to NextEO and approve access. No API key is needed.
+NextEO uses OAuth, so no API key is needed. Inside Gemini CLI, run:
 
-If the connection is not signed in yet, run `/mcp auth nexteo` inside Gemini CLI.
+```text
+/mcp auth nexteo
+```
+
+Choose **Yes** when Gemini CLI asks to open your browser, then sign in to NextEO and approve access.
 
 ## Check the connection
 
-Run `/mcp list` inside Gemini CLI. The `nexteo` server should be listed with its tools.
+Run `/mcp list` inside Gemini CLI. After you sign in, `nexteo` shows as Ready with its tools. Before that, it shows as Disconnected.
 
 ## Update
 
