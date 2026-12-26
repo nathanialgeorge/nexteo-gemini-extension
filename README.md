@@ -2,7 +2,7 @@
 
 Official Gemini CLI extension for [NextEO](https://www.nexteo.ai). It connects Gemini CLI to the NextEO remote MCP server at `https://api.nexteo.ai/mcp`.
 
-**Plan requirement:** NextEO MCP access requires the NextEO Agency plan.
+**Plans:** NextEO MCP access is included on every NextEO plan, including Free. Your plan sets the request limits, and each website returns the data its own plan includes.
 
 ## Install
 
